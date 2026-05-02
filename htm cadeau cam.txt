@@ -13,7 +13,7 @@
 <body>
     <h1>Bienvenue sur mon espace</h1>
     <div class="content">
-        <p>Ceci est mon texte. Je peux écrire ce que je veux ici !</p>
+        <p>pipipipipipipipipipipip</p>
     </div>
 </body>
 </html>
