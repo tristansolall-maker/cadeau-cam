@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Espace Personnel</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.6; }
+        h1 { color: #333; }
+        .content { border-left: 4px solid #007bff; padding-left: 20px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Bienvenue sur mon espace</h1>
+    <div class="content">
+        <p>Ceci est mon texte. Je peux écrire ce que je veux ici !</p>
+    </div>
+</body>
+</html>
